@@ -1,3 +1,6 @@
+import playsGenerated from "./data/plays.generated.json";
+import playersGenerated from "./data/players.generated.json";
+
 export type TeamSide = "home" | "away";
 export type PossessionOwner = TeamSide | "contested" | "out";
 
@@ -37,6 +40,10 @@ export type PlayDefinition = {
   artUrl: string;
   sourceUrl?: string;
   active: boolean;
+  playId?: string;
+  gifUrl?: string;
+  setPieceCode?: string;
+  reads?: string[];
 };
 
 export type PossessionSegment = {
@@ -100,20 +107,13 @@ export const TIME_BUCKETS = [
   "Extra",
 ];
 
-export const DEFAULT_PLAYERS: PlayerSlot[] = [
-  { id: "home-goalie", name: "Bart", team: "home", role: "1 - Goalie", active: true },
-  { id: "home-center", name: "Stan", team: "home", role: "2 - Center", active: true },
-  { id: "home-near-wing", name: "Ryan", team: "home", role: "3 - Near Wing", active: true },
-  { id: "home-far-wing", name: "Max", team: "home", role: "4 - Far Wing", active: true },
-  { id: "home-sub-1", name: "Ducks Sub 1", team: "home", role: "Substitute", active: false },
-  { id: "home-sub-2", name: "Ducks Sub 2", team: "home", role: "Substitute", active: false },
-  { id: "away-goalie", name: "Lucas", team: "away", role: "1 - Goalie", active: true },
-  { id: "away-center", name: "Jairo", team: "away", role: "2 - Center", active: true },
-  { id: "away-near-wing", name: "Matt", team: "away", role: "3 - Near Wing", active: true },
-  { id: "away-far-wing", name: "Lola", team: "away", role: "4 - Far Wing", active: true },
-  { id: "away-sub-1", name: "Steamrollers Sub 1", team: "away", role: "Substitute", active: false },
-  { id: "away-sub-2", name: "Steamrollers Sub 2", team: "away", role: "Substitute", active: false },
-];
+export const DEFAULT_PLAYERS: PlayerSlot[] = playersGenerated.players.map((player) => ({
+  id: player.id,
+  name: player.name,
+  team: player.team as TeamSide,
+  role: player.role,
+  active: player.active,
+}));
 
 export const STAT_DEFINITIONS: StatDefinition[] = [
   {
@@ -637,134 +637,18 @@ export const PLAY_MEMORY_GUIDE = [
   { set: "C", option1: "L", option2: "Center Drifts" },
 ];
 
-const OFFENSIVE_OPTIONS_SLIDE =
-  "https://docs.google.com/presentation/d/1wBEHBsox4MGr2oVqjm_64W5oeayWVubmGtGuTwDE9A4/edit?slide=id.g39cb69dda1a_0_733#slide=id.g39cb69dda1a_0_733";
-
-const DEFENSIVE_OPTIONS_SLIDE =
-  "https://docs.google.com/presentation/d/1wBEHBsox4MGr2oVqjm_64W5oeayWVubmGtGuTwDE9A4/edit?slide=id.g39cb69dda1a_0_708#slide=id.g39cb69dda1a_0_708";
-
-export const DEFAULT_PLAYS: PlayDefinition[] = [
-  {
-    id: "offense-goal-kick-stack",
-    name: "Goal kick - Stack",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-goal-kick-basic",
-    name: "Goal kick - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-side-kick-own-half-basic",
-    name: "Side kick own half - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-side-kick-mid-tap-in",
-    name: "Side kick mid - Tap-in",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-mid-court-basic",
-    name: "Mid court - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-side-kick-near-box-basic",
-    name: "Side kick near box - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-side-kick-wall-basic",
-    name: "Side kick wall - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-top-box-indirect-middle-basic",
-    name: "Top box indirect middle - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-top-box-indirect-side-basic",
-    name: "Top box indirect side - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-corner-basic",
-    name: "Corner - Basic",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "offense-corner-boom-boom",
-    name: "Corner - Boom-boom",
-    type: "offense",
-    artUrl: OFFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: OFFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "defense-goal-kick-50-50-or-shell",
-    name: "Goal kick - 50/50 or Shell",
-    type: "defense",
-    artUrl: DEFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: DEFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "defense-side-kick-own-half-open",
-    name: "Side kick own half - Open",
-    type: "defense",
-    artUrl: DEFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: DEFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "defense-side-kick-mid-funnel",
-    name: "Side kick mid - Funnel",
-    type: "defense",
-    artUrl: DEFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: DEFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-  {
-    id: "defense-mid-court-arrow",
-    name: "Mid court - Arrow",
-    type: "defense",
-    artUrl: DEFENSIVE_OPTIONS_SLIDE,
-    sourceUrl: DEFENSIVE_OPTIONS_SLIDE,
-    active: true,
-  },
-];
+export const DEFAULT_PLAYS: PlayDefinition[] = playsGenerated.plays.map((play) => ({
+  id: play.id,
+  name: play.name,
+  type: play.type as PlayType,
+  artUrl: play.artUrl,
+  sourceUrl: play.sourceUrl,
+  active: play.active,
+  playId: play.playId,
+  gifUrl: play.gifUrl,
+  setPieceCode: play.setPieceCode,
+  reads: play.reads,
+}));
 
 export function createEventId() {
   return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;

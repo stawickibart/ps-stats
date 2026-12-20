@@ -1,0 +1,2675 @@
+{
+  "schema": "v4-sp-playbook-manifest-v1",
+  "playbook_schema": "duckplay-set-v1",
+  "source_repo": "stawickibart/ducks-agent",
+  "source_commit": "26e2065305de74acd0fd228c36ddd3b853e6fb48",
+  "count": 26,
+  "scouting_count": 2,
+  "ps_stats_default_plays": [
+    {
+      "id": "defense-corner-basic-lw",
+      "playId": "def_corner_basic_lw",
+      "name": "Defensive Corner: Their Corner — Basic (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_lw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-corner-basic-rw",
+      "playId": "def_corner_basic_rw",
+      "name": "Defensive Corner: Their Corner — Basic (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_rw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-free-kick-top-box-lola-screen",
+      "playId": "def_fk_top_box_lola_screen",
+      "name": "Defensive Top-Box Free Kick: \"Lola Screen\"",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_fk_top_box_lola_screen.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_fk_top_box_lola_screen.yaml",
+      "setPieceCode": "FKI",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d1-central-trap",
+      "playId": "def_gk_d1_central_trap",
+      "name": "D1 — Chico Punisher Central Trap",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d1_central_trap.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d1_central_trap.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d2-funnel-press-lw",
+      "playId": "def_gk_d2_funnel_press_lw",
+      "name": "D2 — Funnel-to-Sideline Press (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_lw.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d2-funnel-press-rw",
+      "playId": "def_gk_d2_funnel_press_rw",
+      "name": "D2 — Funnel-to-Sideline Press (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_rw.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-kickoff-pinball",
+      "playId": "def_ko_pinball",
+      "name": "Defensive Kickoff: \"Pinball\"",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_pinball.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_pinball.yaml",
+      "setPieceCode": "KOr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-kickoff-v-formation",
+      "playId": "def_ko_v_formation",
+      "name": "Defensive Kickoff: The V Formation",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_v_formation.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_v_formation.yaml",
+      "setPieceCode": "KOr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-close-wall-lw",
+      "playId": "def_sk_close_wall_lw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-close-wall-rw",
+      "playId": "def_sk_close_wall_rw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-arrow-lw",
+      "playId": "def_sk_mid_arrow_lw",
+      "name": "Defensive Side Kick-In: The Arrow (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-arrow-rw",
+      "playId": "def_sk_mid_arrow_rw",
+      "name": "Defensive Side Kick-In: The Arrow (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-funnel-lw",
+      "playId": "def_sk_mid_funnel_lw",
+      "name": "Defensive Side Kick-In: The Funnel (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-funnel-rw",
+      "playId": "def_sk_mid_funnel_rw",
+      "name": "Defensive Side Kick-In: The Funnel (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-corner-runner-redirect-lw",
+      "playId": "off_corner_runner_redirect_lw",
+      "name": "Corner (LW): Runner Redirect & Backdoor",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_lw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-corner-runner-redirect-rw",
+      "playId": "off_corner_runner_redirect_rw",
+      "name": "Corner (RW): Runner Redirect & Backdoor",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_rw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-bart-inside-wing-switch-lw",
+      "playId": "off_gk_bart_inside_wing_switch_lw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_lw.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-bart-inside-wing-switch-rw",
+      "playId": "off_gk_bart_inside_wing_switch_rw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_rw.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-stack-fallback",
+      "playId": "off_gk_stack_fallback",
+      "name": "Goal Kick Fallback: Stack",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_stack_fallback.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_stack_fallback.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-kickoff-corner-pin-and-sweep",
+      "playId": "off_ko_corner_pin_and_sweep",
+      "name": "Offensive Kickoff: Corner Pin / Wing Matchup Sweep",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_ko_corner_pin_and_sweep.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_ko_corner_pin_and_sweep.yaml",
+      "setPieceCode": "KOb",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-att-corner-triangle-lw",
+      "playId": "off_sk_att_corner_triangle_lw",
+      "name": "Attacking Side Kick-In: Corner Triangle (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_lw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-att-corner-triangle-rw",
+      "playId": "off_sk_att_corner_triangle_rw",
+      "name": "Attacking Side Kick-In: Corner Triangle (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_rw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-near-box-basic-lw",
+      "playId": "off_sk_close_lw_basic",
+      "name": "Side Kick Close (LW) — Basic",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_lw_basic.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_lw_basic.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-near-box-basic-rw",
+      "playId": "off_sk_close_rw_basic",
+      "name": "Side Kick Close (RW) — Basic",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_rw_basic.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_rw_basic.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-mid-sweep-lw",
+      "playId": "off_sk_mid_sweep_lw",
+      "name": "Side Kick-In: Regular Sweep (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_lw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-mid-sweep-rw",
+      "playId": "off_sk_mid_sweep_rw",
+      "name": "Side Kick-In: Regular Sweep (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_rw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    }
+  ],
+  "v4_sp_playbook": [
+    {
+      "play_id": "def_corner_basic_lw",
+      "ps_stats_play_id": "defense-corner-basic-lw",
+      "ps_stats_play_id_source": "defense-corner-basic-lw",
+      "name": "Defensive Corner: Their Corner — Basic (LW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "corner kick",
+      "zone": "DGL-LW",
+      "side": "L",
+      "formation": "Anti-Corner-Chase Shell (F03 Blueprint)",
+      "set_piece_code": "Cy",
+      "comms": {
+        "call_word": "Corner Basic Left",
+        "caller": "G",
+        "trigger_word": "Hold Post — Switch!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Near-Post Entry -> Hold Post & Clear WW (F03)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Top-Box Cutback -> Lola Screen & Counter",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Post Whip -> Bart \"Switch!\" & Outlet WW",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Grounded in Ducks 0-SoT 3-straight stops at F03 (20:20) vs Flash! Max B (#51) holds near post/goal line (NEVER chases corner); Bart (#07) seals <=2.0m Touch Max seam (\"Switch!\" swaps posts w/ Max B); Lola (#30) screens top-box cutback at x>=5.9m; Kyle (#08) / Tyler (#35) / Max Z (#05) protects far post & launches diagonal counter!"
+      },
+      "film_clips": [
+        {
+          "match_id": "2026-11-14_ducks_vs_flash",
+          "clip_id": "F03",
+          "ts_start": "20:12",
+          "ts_end": "20:34",
+          "read_executed": "R1",
+          "actor_map": {
+            "G": "Max B (#51)",
+            "C": "Bart (#07)",
+            "NW": "Lola (#30)",
+            "WW": "Max Z (#05)"
+          },
+          "outcome": "zero_sot_cleared",
+          "note": "Three consecutive Flash near-corner restarts stopped with 0 shots on target: Max B held near post (Anti-Corner-Chase), Bart held 1.7m Touch Max seam, Lola screened cutback at >=5.9m, cleared diagonally to Max Z."
+        }
+      ],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_corner_basic_lw.yaml"
+    },
+    {
+      "play_id": "def_corner_basic_rw",
+      "ps_stats_play_id": "defense-corner-basic-rw",
+      "ps_stats_play_id_source": "defense-corner-basic-rw",
+      "name": "Defensive Corner: Their Corner — Basic (RW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "corner kick",
+      "zone": "DGL-RW",
+      "side": "R",
+      "formation": "Anti-Corner-Chase Shell (F03 Blueprint)",
+      "set_piece_code": "Cy",
+      "comms": {
+        "call_word": "Corner Basic Right",
+        "caller": "G",
+        "trigger_word": "Hold Post — Switch!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Near-Post Entry -> Hold Post & Clear WW (F03)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Top-Box Cutback -> Lola Screen & Counter",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Post Whip -> Bart \"Switch!\" & Outlet WW",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Grounded in Ducks 0-SoT 3-straight stops at F03 (20:20) vs Flash! Max B (#51) holds near post/goal line (NEVER chases corner); Bart (#07) seals <=2.0m Touch Max seam (\"Switch!\" swaps posts w/ Max B); Lola (#30) screens top-box cutback at x>=5.9m; Kyle (#08) / Tyler (#35) / Max Z (#05) protects far post & launches diagonal counter!"
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_corner_basic_rw.yaml"
+    },
+    {
+      "play_id": "def_fk_top_box_lola_screen",
+      "ps_stats_play_id": "defense-free-kick-top-box-lola-screen",
+      "ps_stats_play_id_source": "defense-free-kick-top-box-lola-screen",
+      "name": "Defensive Top-Box Free Kick: \"Lola Screen\"",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "indirect free kick",
+      "zone": "DBX-M",
+      "side": "C",
+      "formation": "2-in-Box Stagger + Top-Box Screen",
+      "set_piece_code": "FKI",
+      "comms": {
+        "call_word": "Lola Screen (Rename TBD)",
+        "caller": "NW",
+        "trigger_word": "Box Full! / Switch!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Lola Screen Blocks Shot -> Deflect Wide",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Blind-Side #13 Peel -> WW Calls & Intercepts",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Shot Past Screen -> Touch-Max Save & Outlet",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Max B (#51) + Bart (#07) hold diagonal <=2.0m Touch Max stagger inside own box; Lola (#30) screens Channel 01 at x>=5.9m (>5.4m 3-in-box safety! Split halves w/ Kyle #08 vs Steamrollers); WW watches blind-side #13 backdoor peel and calls early!"
+      },
+      "film_clips": [
+        {
+          "match_id": "2026-11-14_ducks_vs_flash",
+          "clip_id": "F02",
+          "ts_start": "06:28",
+          "ts_end": "06:40",
+          "read_executed": "R1",
+          "actor_map": {
+            "G": "Max B (#51)",
+            "C": "Bart (#07)",
+            "NW": "Lola (#30)",
+            "WW": "Tyler (#35)"
+          },
+          "outcome": "shot_blocked_counter",
+          "note": "Textbook Flash Shell stand: Bart stayed 1.9m flush with Max B (<=2.0m Touch Max) while Lola screened top-box lane vs #06 Red -> #13, intercepted, and sprung Tyler on counter."
+        }
+      ],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_fk_top_box_lola_screen.yaml"
+    },
+    {
+      "play_id": "def_gk_d1_central_trap",
+      "ps_stats_play_id": "defense-goal-kick-d1-central-trap",
+      "ps_stats_play_id_source": "defense-goal-kick-d1-central-trap",
+      "name": "D1 — Chico Punisher Central Trap",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "goal kick",
+      "zone": "ABX-M",
+      "side": "C",
+      "formation": "D1 Central Trap (1-2-1)",
+      "set_piece_code": "Cls",
+      "comms": {
+        "call_word": "Trap!",
+        "caller": "C",
+        "trigger_word": "Jump — Left / Right!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Central Seam FG Intercept -> 1-Touch Layoff (C02 Goal #2!)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Wide LW Pin -> Lola 1v1 Trap (Bart Holds >3.5m Cover)",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Wide RW Pin -> Kyle 1v1 Trap (Mirror Side)",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 4,
+          "code": "R4",
+          "label": "Long Panic Clear -> Max B Deep Middle Sweeper",
+          "kick_type": "open_full_spin",
+          "spin_dir": "straight",
+          "priority_color": "spw_amber",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) owns central seam (67,50); Lola (#30) & Kyle (#08) pin high wide outlets angled inward (without Kyle: Tyler #35 on RW); Max B (#51) protects deep middle."
+      },
+      "film_clips": [
+        {
+          "match_id": "2026-12-05_ducks_vs_gophers",
+          "clip_id": "C02",
+          "ts_start": "22:59",
+          "ts_end": "23:01",
+          "read_executed": "R1",
+          "actor_map": {
+            "C": "Bart (#07)",
+            "NW": "Lola (#30)",
+            "WW": "Kyle (#08)"
+          },
+          "outcome": "goal_scored",
+          "note": "Gophers GK central kick from (87.3,38.5) -> Bart FG intercept at (67,50) (11.0 mph, 0 spin) -> instant 4.9m FG layoff (14.2 mph) to Lola at (81,36) -> Goal #2 (24.0 mph 90° CW)."
+        }
+      ],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_gk_d1_central_trap.yaml"
+    },
+    {
+      "play_id": "def_gk_d2_funnel_press_lw",
+      "ps_stats_play_id": "defense-goal-kick-d2-funnel-press-lw",
+      "ps_stats_play_id_source": "defense-goal-kick-d2-funnel-press-lw",
+      "name": "D2 — Funnel-to-Sideline Press (LW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "goal kick",
+      "zone": "ABX-LW",
+      "side": "L",
+      "formation": "D2 Funnel-to-Sideline Press",
+      "set_piece_code": "Cls",
+      "comms": {
+        "call_word": "Funnel Left!",
+        "caller": "C",
+        "trigger_word": "Mine — Clear!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Funnel LW Touch -> Lola Clears >3m -> Bart 2nd-Touch 1v1",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Backside Slip Past Funnel -> Max B Covers Space",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Side Switch Away from Funnel -> Kyle Floats & Delays",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Lola (#30) presses ball-side wing to deny outside sweep & peel >3m BEFORE touch; Bart (#07) attacks 2nd touch in advantaged 1v1; Max B (#51) covers backside; Kyle (#08) floats far side."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_gk_d2_funnel_press_lw.yaml"
+    },
+    {
+      "play_id": "def_gk_d2_funnel_press_rw",
+      "ps_stats_play_id": "defense-goal-kick-d2-funnel-press-rw",
+      "ps_stats_play_id_source": "defense-goal-kick-d2-funnel-press-rw",
+      "name": "D2 — Funnel-to-Sideline Press (RW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "goal kick",
+      "zone": "ABX-RW",
+      "side": "R",
+      "formation": "D2 Funnel-to-Sideline Press",
+      "set_piece_code": "Cls",
+      "comms": {
+        "call_word": "Funnel Right!",
+        "caller": "C",
+        "trigger_word": "Mine — Clear!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Funnel RW Touch -> Lola Clears >3m -> Bart 2nd-Touch 1v1",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Backside Slip Past Funnel -> Max B Covers Space",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Side Switch Away from Funnel -> Kyle Floats & Delays",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Lola (#30) presses ball-side wing to deny outside sweep & peel >3m BEFORE touch; Bart (#07) attacks 2nd touch in advantaged 1v1; Max B (#51) covers backside; Kyle (#08) floats far side."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_gk_d2_funnel_press_rw.yaml"
+    },
+    {
+      "play_id": "def_ko_pinball",
+      "ps_stats_play_id": "defense-kickoff-pinball",
+      "ps_stats_play_id_source": "defense-kickoff-pinball",
+      "name": "Defensive Kickoff: \"Pinball\"",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "kickoff",
+      "zone": "DBX-M",
+      "side": "C",
+      "formation": "Pinball (2-Layer Anti-Shooter Trap)",
+      "set_piece_code": "KOr",
+      "comms": {
+        "call_word": "Pinball!",
+        "caller": "C",
+        "trigger_word": "Trap — Deflect Wide!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Center Bomb Left -> Bart Redirects High LW",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Center Bomb Right -> Max B Redirects High RW",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Wide Wing Bailout -> High Wing Traps Rail",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Anti-shooter alternative to V Formation vs strong center-kick teams (Flash / Steamrollers / Auburn). Max B (#51) & Bart (#07) sit level ~5m apart at top of own box (2 legal box slots); both Wings sit wide near halfway (x=13.4m <= 15.0m, >5m off ball) to funnel & receive wide pinball redirects!"
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_ko_pinball.yaml"
+    },
+    {
+      "play_id": "def_ko_v_formation",
+      "ps_stats_play_id": "defense-kickoff-v-formation",
+      "ps_stats_play_id_source": "defense-kickoff-v-formation",
+      "name": "Defensive Kickoff: The V Formation",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "kickoff",
+      "zone": "DBX-M",
+      "side": "C",
+      "formation": "The V Formation",
+      "set_piece_code": "KOr",
+      "comms": {
+        "call_word": "V Formation",
+        "caller": "C",
+        "trigger_word": "Rush!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "LW Wing Rush -> Intercept & Deflect Up-Floor",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "RW Wing Rush -> Intercept & Deflect Up-Floor",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Miss Rule: Ball Behind Wings -> Bart Engages & Outlets High (REV)",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Max B (#51) anchors behind Bart (#07) in own box (2 legal box slots); both Wings line up just outside 5.4m box line slightly inside ±4m lines facing outwards."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_ko_v_formation.yaml"
+    },
+    {
+      "play_id": "def_sk_close_wall_lw",
+      "ps_stats_play_id": "defense-side-kick-close-wall-lw",
+      "ps_stats_play_id_source": "defense-side-kick-close-wall-lw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (LW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DBX-LW",
+      "side": "L",
+      "formation": "Box Wall (2-in-Box + REV Outlet)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "\"Box Wall\" Left (Rename TBD)",
+        "caller": "C",
+        "trigger_word": "Hold Wall — Counter!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "NW Seals Lane -> Force Give-and-Go / Counter",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Cross-Box Bomb -> Max B Blocks -> Outlet WW",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Post Switch -> Bart Sweeps & Counters",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Max B (#51) + Bart (#07) form the legal 2-chair box wall (<=2 inside 5x8m box, <=2.0m Touch Max seam); ball-side Wing (NW) seals near sideline >=5.0m from ball & >=5.9m outside box; weak-side Wing (WW) starts pre-angled REV facing own goal for instant counter!"
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_close_wall_lw.yaml"
+    },
+    {
+      "play_id": "def_sk_close_wall_rw",
+      "ps_stats_play_id": "defense-side-kick-close-wall-rw",
+      "ps_stats_play_id_source": "defense-side-kick-close-wall-rw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (RW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DBX-RW",
+      "side": "R",
+      "formation": "Box Wall (2-in-Box + REV Outlet)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "\"Box Wall\" Right (Rename TBD)",
+        "caller": "C",
+        "trigger_word": "Hold Wall — Counter!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "NW Seals Lane -> Force Give-and-Go / Counter",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Cross-Box Bomb -> Max B Blocks -> Outlet WW",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Far-Post Switch -> Bart Sweeps & Counters",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)"
+        },
+        "without_kyle": {
+          "G": "Max B (#51)",
+          "C": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)"
+        },
+        "sub_inheritance": "Max B (#51) + Bart (#07) form the legal 2-chair box wall (<=2 inside 5x8m box, <=2.0m Touch Max seam); ball-side Wing (NW) seals near sideline >=5.0m from ball & >=5.9m outside box; weak-side Wing (WW) starts pre-angled REV facing own goal for instant counter!"
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_close_wall_rw.yaml"
+    },
+    {
+      "play_id": "def_sk_mid_arrow_lw",
+      "ps_stats_play_id": "defense-side-kick-mid-arrow-lw",
+      "ps_stats_play_id_source": "defense-side-kick-mid-arrow-lw",
+      "name": "Defensive Side Kick-In: The Arrow (LW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DHF-LW",
+      "side": "L",
+      "formation": "The Arrow (Aggressive Press)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "Arrow Left",
+        "caller": "C",
+        "trigger_word": "Jump!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Bart Jumps Receiver Lane -> Counter Chain",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Gap Slip -> GK (Max B) Aggressive Intercept",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Weak-Side Switch -> Far Wing Jumps",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Kyle (#08)",
+          "C": "Bart (#07)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) anchors aggressive Center press (C); Max B (#51) steps into C–NW gap (G) unless extreme-defense variant (WW slides to gap, G stays home); NW holds ~7m sideline."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_mid_arrow_lw.yaml"
+    },
+    {
+      "play_id": "def_sk_mid_arrow_rw",
+      "ps_stats_play_id": "defense-side-kick-mid-arrow-rw",
+      "ps_stats_play_id_source": "defense-side-kick-mid-arrow-rw",
+      "name": "Defensive Side Kick-In: The Arrow (RW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DHF-RW",
+      "side": "R",
+      "formation": "The Arrow (Aggressive Press)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "Arrow Right",
+        "caller": "C",
+        "trigger_word": "Jump!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Bart Jumps Receiver Lane -> Counter Chain",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Gap Slip -> GK (Max B) Aggressive Intercept",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Weak-Side Switch -> Far Wing Jumps",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Kyle (#08)",
+          "C": "Bart (#07)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) anchors aggressive Center press (C); Max B (#51) steps into C–NW gap (G) unless extreme-defense variant (WW slides to gap, G stays home); NW holds ~7m sideline."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_mid_arrow_rw.yaml"
+    },
+    {
+      "play_id": "def_sk_mid_funnel_lw",
+      "ps_stats_play_id": "defense-side-kick-mid-funnel-lw",
+      "ps_stats_play_id_source": "defense-side-kick-mid-funnel-lw",
+      "name": "Defensive Side Kick-In: The Funnel (LW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DHF-LW",
+      "side": "L",
+      "formation": "The Funnel (Advantaged 1v1)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "Funnel Left",
+        "caller": "C",
+        "trigger_word": "Clear — Mine!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "NW Clears UPFIELD (+X) -> Forced Inside Touch -> Bart 1v1",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Backside Slip -> GK Covers Space",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Weak-Side Switch -> Far Wing Holds & Counters",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Kyle (#08)",
+          "C": "Bart (#07)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) starts on sideline (C) and rushes in for advantaged 1v1 on forced inside touch; Pressing Wing (NW) denies outside sweep and MUST clear UPFIELD toward OFFENSE (+X, >3m BEFORE 2nd touch); Max B (#51) covers backside."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_mid_funnel_lw.yaml"
+    },
+    {
+      "play_id": "def_sk_mid_funnel_rw",
+      "ps_stats_play_id": "defense-side-kick-mid-funnel-rw",
+      "ps_stats_play_id_source": "defense-side-kick-mid-funnel-rw",
+      "name": "Defensive Side Kick-In: The Funnel (RW)",
+      "status": "draft_for_bart",
+      "phase": "D-set",
+      "restart": "side kick",
+      "zone": "DHF-RW",
+      "side": "R",
+      "formation": "The Funnel (Advantaged 1v1)",
+      "set_piece_code": "SIr",
+      "comms": {
+        "call_word": "Funnel Right",
+        "caller": "C",
+        "trigger_word": "Clear — Mine!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "NW Clears UPFIELD (+X) -> Forced Inside Touch -> Bart 1v1",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Backside Slip -> GK Covers Space",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Weak-Side Switch -> Far Wing Holds & Counters",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "NW": "Kyle (#08)",
+          "C": "Bart (#07)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "NW": "Lola (#30)",
+          "C": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) starts on sideline (C) and rushes in for advantaged 1v1 on forced inside touch; Pressing Wing (NW) denies outside sweep and MUST clear UPFIELD toward OFFENSE (+X, >3m BEFORE 2nd touch); Max B (#51) covers backside."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/def_sk_mid_funnel_rw.yaml"
+    },
+    {
+      "play_id": "off_corner_runner_redirect_lw",
+      "ps_stats_play_id": "offense-corner-runner-redirect-lw",
+      "ps_stats_play_id_source": "offense-corner-runner-redirect-lw",
+      "name": "Corner (LW): Runner Redirect & Backdoor",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "corner kick",
+      "zone": "CRN-LW",
+      "side": "L",
+      "formation": "3-up",
+      "set_piece_code": "Cy",
+      "comms": {
+        "call_word": "Corner Left — Runner",
+        "caller": "K",
+        "trigger_word": "Runner Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Runner Middle 90° Redirect",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Dummy Leave -> Far-Wing Finish",
+          "kick_type": "set_ball",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "180° Reposition -> 90° Cutback Near Post",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Tyler/Eddie default to WW; if both play, Eddie goes G."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_corner_runner_redirect_lw.yaml"
+    },
+    {
+      "play_id": "off_corner_runner_redirect_rw",
+      "ps_stats_play_id": "offense-corner-runner-redirect-rw",
+      "ps_stats_play_id_source": "offense-corner-runner-redirect-rw",
+      "name": "Corner (RW): Runner Redirect & Backdoor",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "corner kick",
+      "zone": "CRN-RW",
+      "side": "R",
+      "formation": "3-up",
+      "set_piece_code": "Cy",
+      "comms": {
+        "call_word": "Corner Right — Runner",
+        "caller": "K",
+        "trigger_word": "Runner Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Runner Middle 90° Redirect",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Dummy Leave -> Far-Wing Finish",
+          "kick_type": "set_ball",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "180° Reposition -> 90° Cutback Near Post",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Tyler/Eddie default to WW; if both play, Eddie goes G."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_corner_runner_redirect_rw.yaml"
+    },
+    {
+      "play_id": "off_gk_bart_inside_wing_switch_lw",
+      "ps_stats_play_id": "offense-goal-kick-bart-inside-wing-switch-lw",
+      "ps_stats_play_id_source": "offense-goal-kick-bart-inside-wing-switch-lw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (LW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "goal kick",
+      "zone": "DBX-LW",
+      "side": "L",
+      "formation": "Inside-Wing Switch",
+      "set_piece_code": "Clp",
+      "comms": {
+        "call_word": "Switch Left!",
+        "caller": "K",
+        "trigger_word": "Hit — Turn! / Drive!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Inside-Wing (REV) -> Immediate 90° Switch to Other Wing!",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Max B Short FG -> Bart Upcourt Drive (Max B's ONLY Kick!)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 70
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Bailout: Direct Switch to Wide Wing / Audible Stack",
+          "kick_type": "open_full_spin",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) takes almost all Ducks goal kicks; Max B (#51) stays in box (his ONLY goal kick is Read 2 short FG straight to Bart for a drive!). Either Lola (#30) or Kyle (#08) works the ball-side inside-wing backwards seal (NW) while the other holds wide opposite wing (WW)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_gk_bart_inside_wing_switch_lw.yaml"
+    },
+    {
+      "play_id": "off_gk_bart_inside_wing_switch_rw",
+      "ps_stats_play_id": "offense-goal-kick-bart-inside-wing-switch-rw",
+      "ps_stats_play_id_source": "offense-goal-kick-bart-inside-wing-switch-rw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (RW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "goal kick",
+      "zone": "DBX-RW",
+      "side": "R",
+      "formation": "Inside-Wing Switch",
+      "set_piece_code": "Clp",
+      "comms": {
+        "call_word": "Switch Right!",
+        "caller": "K",
+        "trigger_word": "Hit — Turn! / Drive!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Inside-Wing (REV) -> Immediate 90° Switch to Other Wing!",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Max B Short FG -> Bart Upcourt Drive (Max B's ONLY Kick!)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 70
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Bailout: Direct Switch to Wide Wing / Audible Stack",
+          "kick_type": "open_full_spin",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) takes almost all Ducks goal kicks; Max B (#51) stays in box (his ONLY goal kick is Read 2 short FG straight to Bart for a drive!). Either Lola (#30) or Kyle (#08) works the ball-side inside-wing backwards seal (NW) while the other holds wide opposite wing (WW)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_gk_bart_inside_wing_switch_rw.yaml"
+    },
+    {
+      "play_id": "off_gk_stack_fallback",
+      "ps_stats_play_id": "offense-goal-kick-stack-fallback",
+      "ps_stats_play_id_source": "offense-goal-kick-stack-fallback",
+      "name": "Goal Kick Fallback: Stack",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "goal kick",
+      "zone": "DBX-M",
+      "side": "C",
+      "formation": "Stack (Break Tight Man-Mark)",
+      "set_piece_code": "Clp",
+      "comms": {
+        "call_word": "Stack!",
+        "caller": "K",
+        "trigger_word": "Go!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Lane Open -> Ball Behind Far Wing (Backwards Dribble / 180°)",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "D3 Doesn't Follow -> Hit Motion Runner (NW)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "D3 Follows Motion -> Pass to Max B (G) Sideline Dribble-Out",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 70
+        },
+        {
+          "n": 4,
+          "code": "R4",
+          "label": "D2 Cheats / Locked Tight -> Deep Boundary Clear",
+          "kick_type": "open_full_spin",
+          "spin_dir": "right_cw",
+          "priority_color": "spw_amber",
+          "spw_plus_target": false,
+          "mustard_pct": 95
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Kyle (#08)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) kicks (K, aligned to hit all 4 reads without repositioning); Lola (#30) runs stack motion past D3 (NW); Max B (#51) stacks low sideline as dribble-out outlet (G, drops home if R1/R2/R4 hit); Kyle (#08) holds high far touchline (WW; Tyler #35 without Kyle)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_gk_stack_fallback.yaml"
+    },
+    {
+      "play_id": "off_ko_corner_pin_and_sweep",
+      "ps_stats_play_id": "offense-kickoff-corner-pin-and-sweep",
+      "ps_stats_play_id_source": "offense-kickoff-corner-pin-and-sweep",
+      "name": "Offensive Kickoff: Corner Pin / Wing Matchup Sweep",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "kickoff",
+      "zone": "AHF-M",
+      "side": "C",
+      "formation": "Kickoff 1-2-1 (Corner Pin / Halfway Sweep)",
+      "set_piece_code": "KOb",
+      "comms": {
+        "call_word": "Corner Pin / Matchup",
+        "caller": "K",
+        "trigger_word": "Pin! / Sweep!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Full Spin Corner Pin -> Lock Opp Deep",
+          "kick_type": "open_full_spin",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 95
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "RW Halfway-Line Sweep -> Beat oW2 to Corner",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "LW Halfway-Line Sweep -> Beat oW1 to Corner",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Bart (#07) takes kickoff (K); Wings MUST stay behind halfway line (x<=14.8m) until kick, then favorable 1v1 Wing receives sweep right on halfway line (x≈15.2m) & beats marker into attacking corner."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_ko_corner_pin_and_sweep.yaml"
+    },
+    {
+      "play_id": "off_sk_att_corner_triangle_lw",
+      "ps_stats_play_id": "offense-side-kick-att-corner-triangle-lw",
+      "ps_stats_play_id_source": "offense-side-kick-att-corner-triangle-lw",
+      "name": "Attacking Side Kick-In: Corner Triangle (LW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "AHF-LW",
+      "side": "L",
+      "formation": "Corner Triangle",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Corner Triangle (Left)",
+        "caller": "K",
+        "trigger_word": "Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Corner -> Top-of-Box Seam Finish",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 2,
+          "code": "SPW",
+          "label": "Read 2: Corner Wall Bank -> Closer Set Piece",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "spw_amber",
+          "spw_plus_target": true,
+          "mustard_pct": 90
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Read 3 / Bailout: Corner FG Recycle -> Kicker",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 70
+        },
+        {
+          "n": 4,
+          "code": "R3B",
+          "label": "Triangle Switch: Kicker -> Top-of-Box (WW)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Bart (#07) initiates at K, Kyle (#08) works Corner Wing (NW), Lola (#30) finishes from Top-of-Box (WW), Max B (#51) holds defensive cover (G)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_att_corner_triangle_lw.yaml"
+    },
+    {
+      "play_id": "off_sk_att_corner_triangle_rw",
+      "ps_stats_play_id": "offense-side-kick-att-corner-triangle-rw",
+      "ps_stats_play_id_source": "offense-side-kick-att-corner-triangle-rw",
+      "name": "Attacking Side Kick-In: Corner Triangle (RW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "AHF-RW",
+      "side": "R",
+      "formation": "Corner Triangle",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Corner Triangle (Right)",
+        "caller": "K",
+        "trigger_word": "Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Corner -> Top-of-Box Seam Finish",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 2,
+          "code": "SPW",
+          "label": "Read 2: Corner Wall Bank -> Closer Set Piece",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "spw_amber",
+          "spw_plus_target": true,
+          "mustard_pct": 90
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Read 3 / Bailout: Corner FG Recycle -> Kicker",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 70
+        },
+        {
+          "n": 4,
+          "code": "R3B",
+          "label": "Triangle Switch: Kicker -> Top-of-Box (WW)",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "NW": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Bart (#07) initiates at K, Kyle (#08) works Corner Wing (NW), Lola (#30) finishes from Top-of-Box (WW), Max B (#51) holds defensive cover (G)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_att_corner_triangle_rw.yaml"
+    },
+    {
+      "play_id": "off_sk_close_lw_basic",
+      "ps_stats_play_id": "offense-side-kick-near-box-basic-lw",
+      "ps_stats_play_id_source": "offense-side-kick-near-box-basic",
+      "name": "Side Kick Close (LW) — Basic",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "ABX-LW",
+      "side": "L",
+      "formation": "3-up",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Close Left",
+        "caller": "K",
+        "trigger_word": "Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Weak-Side Cross-Box Bomb",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Near-Post Seam Redirect",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Goalie Switch / Give-and-Go Bailout",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        },
+        {
+          "n": 4,
+          "code": "SPW",
+          "label": "Wall Bank -> Win Corner (SPW+)",
+          "kick_type": "open_full_spin",
+          "spin_dir": "right_cw",
+          "priority_color": "spw_amber",
+          "spw_plus_target": true,
+          "mustard_pct": 95
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Kyle (#08)",
+          "NW": "Lola (#30)",
+          "WW": "Bart (#07)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Lola (#30)",
+          "NW": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Tyler/Eddie default to WW; if both play, Eddie goes G."
+      },
+      "film_clips": [
+        {
+          "match_id": "2026-12-05_ducks_vs_gophers",
+          "clip_id": "C11",
+          "ts_start": "12:56",
+          "ts_end": "13:04",
+          "read_executed": "R1",
+          "actor_map": {
+            "K": "Kyle (#08)",
+            "WW": "Tyler (#35)"
+          },
+          "outcome": "shot_blocked",
+          "note": "Kyle 90° CW cross-box pass (24.8 mph) from (83,4) to Tyler at (91,74) -> 22.0 mph shot."
+        },
+        {
+          "match_id": "2026-12-05_ducks_vs_gophers",
+          "clip_id": "V07",
+          "ts_start": "24:34",
+          "ts_end": "24:40",
+          "read_executed": "SPW",
+          "actor_map": {
+            "K": "Bart (#07)"
+          },
+          "outcome": "spw_plus_corner_won",
+          "note": "Bart LW deflection off defender at (87,12) -> (95,2) winning attacking corner (SPW+)."
+        }
+      ],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_close_lw_basic.yaml"
+    },
+    {
+      "play_id": "off_sk_close_rw_basic",
+      "ps_stats_play_id": "offense-side-kick-near-box-basic-rw",
+      "ps_stats_play_id_source": "offense-side-kick-near-box-basic",
+      "name": "Side Kick Close (RW) — Basic",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "ABX-RW",
+      "side": "R",
+      "formation": "3-up",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Close Right",
+        "caller": "K",
+        "trigger_word": "Go",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Weak-Side Cross-Box Bomb",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 90
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "Near-Post Seam Redirect",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 80
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Goalie Switch / Give-and-Go Bailout",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        },
+        {
+          "n": 4,
+          "code": "SPW",
+          "label": "Wall Bank -> Win Corner (SPW+)",
+          "kick_type": "open_full_spin",
+          "spin_dir": "left_ccw",
+          "priority_color": "spw_amber",
+          "spw_plus_target": true,
+          "mustard_pct": 95
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Kyle (#08)",
+          "NW": "Lola (#30)",
+          "WW": "Bart (#07)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Lola (#30)",
+          "NW": "Bart (#07)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Tyler/Eddie default to WW; if both play, Eddie goes G."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_close_rw_basic.yaml"
+    },
+    {
+      "play_id": "off_sk_mid_sweep_lw",
+      "ps_stats_play_id": "offense-side-kick-mid-sweep-lw",
+      "ps_stats_play_id_source": "offense-side-kick-mid-sweep-lw",
+      "name": "Side Kick-In: Regular Sweep (LW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "DHF-LW",
+      "side": "L",
+      "formation": "Regular Sweep (X=25–55)",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Regular Sweep (Left)",
+        "caller": "K",
+        "trigger_word": "Sweep / GO!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Press Up -> Back Pass & Give-and-Go",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "No Press -> Center Dummy to Far Wing",
+          "kick_type": "open_90",
+          "spin_dir": "right_cw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Audible \"GO!\": Sideline Go-Route + Swap",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "spw_amber",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 4,
+          "code": "R4",
+          "label": "Center Far-Side Sweep & 3-Player Rotation",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "C": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "C": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Bart (#07) takes side kick-in (K), Kyle (#08) reads Center (C), Lola (#30) holds Far Wing (WW, explicitly NOT in corner), Max B (#51) covers own box (G)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_mid_sweep_lw.yaml"
+    },
+    {
+      "play_id": "off_sk_mid_sweep_rw",
+      "ps_stats_play_id": "offense-side-kick-mid-sweep-rw",
+      "ps_stats_play_id_source": "offense-side-kick-mid-sweep-rw",
+      "name": "Side Kick-In: Regular Sweep (RW)",
+      "status": "draft_for_bart",
+      "phase": "O-set",
+      "restart": "side kick",
+      "zone": "DHF-RW",
+      "side": "R",
+      "formation": "Regular Sweep (X=25–55)",
+      "set_piece_code": "SIp",
+      "comms": {
+        "call_word": "Regular Sweep (Right)",
+        "caller": "K",
+        "trigger_word": "Sweep / GO!",
+        "reset_cue": "Reset — Home!"
+      },
+      "read_tags": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "reads": [
+        {
+          "n": 1,
+          "code": "R1",
+          "label": "Press Up -> Back Pass & Give-and-Go",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "read1_gold",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        },
+        {
+          "n": 2,
+          "code": "R2",
+          "label": "No Press -> Center Dummy to Far Wing",
+          "kick_type": "open_90",
+          "spin_dir": "left_ccw",
+          "priority_color": "read2_cyan",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 3,
+          "code": "R3",
+          "label": "Audible \"GO!\": Sideline Go-Route + Swap",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "spw_amber",
+          "spw_plus_target": false,
+          "mustard_pct": 85
+        },
+        {
+          "n": 4,
+          "code": "R4",
+          "label": "Center Far-Side Sweep & 3-Player Rotation",
+          "kick_type": "open_front_guard",
+          "spin_dir": "straight",
+          "priority_color": "bailout_dashed",
+          "spw_plus_target": false,
+          "mustard_pct": 75
+        }
+      ],
+      "personnel_2026_27": {
+        "with_kyle": {
+          "K": "Bart (#07)",
+          "C": "Kyle (#08)",
+          "WW": "Lola (#30)",
+          "G": "Max B (#51)"
+        },
+        "without_kyle": {
+          "K": "Bart (#07)",
+          "C": "Lola (#30)",
+          "WW": "Tyler (#35)",
+          "G": "Max B (#51)"
+        },
+        "sub_inheritance": "Sub inherits bold primary role; Bart (#07) takes side kick-in (K), Kyle (#08) reads Center (C), Lola (#30) holds Far Wing (WW, explicitly NOT in corner), Max B (#51) covers own box (G)."
+      },
+      "film_clips": [],
+      "legal_passed": true,
+      "legal_summary": "LEGAL — legality block present",
+      "yaml_path": "ducks-agent/playbook/sets/off_sk_mid_sweep_rw.yaml"
+    }
+  ],
+  "scouting_sets": [
+    {
+      "id": "scout_gophers_gk_central_22m59s",
+      "name": "Scout: Chico Gophers Central Goal Kick (C02 Goal #2)",
+      "kind": "scouting",
+      "team": "Chico Gophers",
+      "perspective": "opponent",
+      "status": "decoded",
+      "restart": "goal kick",
+      "zone": "DBX-M",
+      "side": "C",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "scouting_roster": {
+        "opponent_team": "Chico Gophers",
+        "opponent_cast": {
+          "K": "Gophers GK",
+          "C": "Hunter",
+          "NW": "Josh Burger",
+          "WW": "Gophers Wing"
+        },
+        "ducks_defenders": {
+          "oG": "Max B (#51)",
+          "oC": "Bart (#07)",
+          "oW1": "Lola (#30)",
+          "oW2": "Kyle (#08)"
+        }
+      },
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/scouting/scout_gophers_gk_central_22m59s.yaml",
+      "yaml_path": "ducks-agent/playbook/sets/scouting/scout_gophers_gk_central_22m59s.yaml",
+      "active": false
+    },
+    {
+      "id": "scout_gophers_sk_josh_lw_17m48s",
+      "name": "Scout: Chico Gophers LW Kick-In — Josh Burger (V06)",
+      "kind": "scouting",
+      "team": "Chico Gophers",
+      "perspective": "opponent",
+      "status": "decoded",
+      "restart": "side kick",
+      "zone": "AHF-RW",
+      "side": "R",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "scouting_roster": {
+        "opponent_team": "Chico Gophers",
+        "opponent_cast": {
+          "K": "Josh Burger",
+          "NW": "Hunter",
+          "WW": "Gophers Wing",
+          "G": "Gophers GK"
+        },
+        "ducks_defenders": {
+          "oG": "Max B (#51)",
+          "oC": "Bart (#07)",
+          "oW1": "Kyle (#08)",
+          "oW2": "Tyler (#35)"
+        }
+      },
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/scouting/scout_gophers_sk_josh_lw_17m48s.yaml",
+      "yaml_path": "ducks-agent/playbook/sets/scouting/scout_gophers_sk_josh_lw_17m48s.yaml",
+      "active": false
+    }
+  ]
+}

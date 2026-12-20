@@ -1,0 +1,459 @@
+{
+  "schema": "ps-stats-plays-v1",
+  "source": "ducks-agent/playbook/sets",
+  "count": 26,
+  "plays": [
+    {
+      "id": "defense-corner-basic-lw",
+      "playId": "def_corner_basic_lw",
+      "name": "Defensive Corner: Their Corner — Basic (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_lw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-corner-basic-rw",
+      "playId": "def_corner_basic_rw",
+      "name": "Defensive Corner: Their Corner — Basic (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_corner_basic_rw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-free-kick-top-box-lola-screen",
+      "playId": "def_fk_top_box_lola_screen",
+      "name": "Defensive Top-Box Free Kick: \"Lola Screen\"",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_fk_top_box_lola_screen.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_fk_top_box_lola_screen.yaml",
+      "setPieceCode": "FKI",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d1-central-trap",
+      "playId": "def_gk_d1_central_trap",
+      "name": "D1 — Chico Punisher Central Trap",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d1_central_trap.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d1_central_trap.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d2-funnel-press-lw",
+      "playId": "def_gk_d2_funnel_press_lw",
+      "name": "D2 — Funnel-to-Sideline Press (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_lw.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-goal-kick-d2-funnel-press-rw",
+      "playId": "def_gk_d2_funnel_press_rw",
+      "name": "D2 — Funnel-to-Sideline Press (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_gk_d2_funnel_press_rw.yaml",
+      "setPieceCode": "Cls",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-kickoff-pinball",
+      "playId": "def_ko_pinball",
+      "name": "Defensive Kickoff: \"Pinball\"",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_pinball.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_pinball.yaml",
+      "setPieceCode": "KOr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-kickoff-v-formation",
+      "playId": "def_ko_v_formation",
+      "name": "Defensive Kickoff: The V Formation",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_v_formation.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_ko_v_formation.yaml",
+      "setPieceCode": "KOr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-close-wall-lw",
+      "playId": "def_sk_close_wall_lw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-close-wall-rw",
+      "playId": "def_sk_close_wall_rw",
+      "name": "Defensive Close Kick-In: \"Box Wall\" (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_close_wall_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-arrow-lw",
+      "playId": "def_sk_mid_arrow_lw",
+      "name": "Defensive Side Kick-In: The Arrow (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-arrow-rw",
+      "playId": "def_sk_mid_arrow_rw",
+      "name": "Defensive Side Kick-In: The Arrow (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_arrow_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-funnel-lw",
+      "playId": "def_sk_mid_funnel_lw",
+      "name": "Defensive Side Kick-In: The Funnel (LW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_lw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "defense-side-kick-mid-funnel-rw",
+      "playId": "def_sk_mid_funnel_rw",
+      "name": "Defensive Side Kick-In: The Funnel (RW)",
+      "type": "defense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/def_sk_mid_funnel_rw.yaml",
+      "setPieceCode": "SIr",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-corner-runner-redirect-lw",
+      "playId": "off_corner_runner_redirect_lw",
+      "name": "Corner (LW): Runner Redirect & Backdoor",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_lw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-corner-runner-redirect-rw",
+      "playId": "off_corner_runner_redirect_rw",
+      "name": "Corner (RW): Runner Redirect & Backdoor",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_corner_runner_redirect_rw.yaml",
+      "setPieceCode": "Cy",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-bart-inside-wing-switch-lw",
+      "playId": "off_gk_bart_inside_wing_switch_lw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_lw.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-bart-inside-wing-switch-rw",
+      "playId": "off_gk_bart_inside_wing_switch_rw",
+      "name": "Bart Goal Kick: Inside-Wing 90° Switch (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_bart_inside_wing_switch_rw.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-goal-kick-stack-fallback",
+      "playId": "off_gk_stack_fallback",
+      "name": "Goal Kick Fallback: Stack",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_stack_fallback.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_gk_stack_fallback.yaml",
+      "setPieceCode": "Clp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-kickoff-corner-pin-and-sweep",
+      "playId": "off_ko_corner_pin_and_sweep",
+      "name": "Offensive Kickoff: Corner Pin / Wing Matchup Sweep",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_ko_corner_pin_and_sweep.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_ko_corner_pin_and_sweep.yaml",
+      "setPieceCode": "KOb",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-att-corner-triangle-lw",
+      "playId": "off_sk_att_corner_triangle_lw",
+      "name": "Attacking Side Kick-In: Corner Triangle (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_lw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-att-corner-triangle-rw",
+      "playId": "off_sk_att_corner_triangle_rw",
+      "name": "Attacking Side Kick-In: Corner Triangle (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_att_corner_triangle_rw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "SET",
+        "R1",
+        "SPW",
+        "R3",
+        "R3B"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-near-box-basic-lw",
+      "playId": "off_sk_close_lw_basic",
+      "name": "Side Kick Close (LW) — Basic",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_lw_basic.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_lw_basic.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-near-box-basic-rw",
+      "playId": "off_sk_close_rw_basic",
+      "name": "Side Kick Close (RW) — Basic",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_rw_basic.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_close_rw_basic.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "SPW"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-mid-sweep-lw",
+      "playId": "off_sk_mid_sweep_lw",
+      "name": "Side Kick-In: Regular Sweep (LW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_lw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_lw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    },
+    {
+      "id": "offense-side-kick-mid-sweep-rw",
+      "playId": "off_sk_mid_sweep_rw",
+      "name": "Side Kick-In: Regular Sweep (RW)",
+      "type": "offense",
+      "artUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_rw.yaml",
+      "gifUrl": "",
+      "sourceUrl": "https://github.com/stawickibart/ducks-agent/blob/main/playbook/sets/off_sk_mid_sweep_rw.yaml",
+      "setPieceCode": "SIp",
+      "reads": [
+        "Quick",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "active": true
+    }
+  ]
+}

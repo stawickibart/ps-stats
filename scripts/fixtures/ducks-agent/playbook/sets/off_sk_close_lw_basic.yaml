@@ -1,0 +1,44 @@
+schema: duckplay-set-v1
+id: off_sk_close_lw_basic
+name: Side Kick Close (LW) — Basic
+kind: play
+status: draft_for_bart
+situation:
+  phase: O-set
+  restart: side kick
+  zone: ABX-LW
+  side: L
+  formation: 3-up
+personnel_2026_27:
+  with_kyle:
+    K: Kyle (#08)
+    NW: Lola (#30)
+    WW: Bart (#07)
+    G: Max B (#51)
+  without_kyle:
+    K: Lola (#30)
+    NW: Bart (#07)
+    WW: Tyler (#35)
+    G: Max B (#51)
+comms:
+  call_word: Close Left
+  caller: K
+  trigger_word: Go
+  reset_cue: Reset — Home!
+reads:
+- n: 1
+  code: R1
+  label: Weak-Side Cross-Box Bomb
+  kick_type: open_90
+  spin_dir: right_cw
+  priority_color: read1_gold
+  mustard_pct: 90
+stats_bridge:
+  ps_stats_play_id: offense-side-kick-near-box-basic
+  ps_stats_type: offense
+  ps_stats_set_piece_code: SIp
+  v4_read_tags:
+  - Quick
+  - R1
+legal:
+  checked_by: fixture

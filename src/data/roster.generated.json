@@ -1,0 +1,78 @@
+{
+  "schema": "ps-stats-roster-v1",
+  "source": "ducks-agent/team/players",
+  "season": "2026-27",
+  "count": 7,
+  "players": [
+    {
+      "playerId": "bart_stawicki",
+      "name": "Bart Stawicki",
+      "shortName": "Bart",
+      "jersey": "07",
+      "jerseySource": "player_frontmatter",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/bart_stawicki.md"
+    },
+    {
+      "playerId": "eddie_contreras",
+      "name": "Eddie Contreras",
+      "shortName": "Eddie",
+      "jersey": "25",
+      "jerseySource": "player_frontmatter",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/eddie_contreras.md"
+    },
+    {
+      "playerId": "kyle_colton",
+      "name": "Kyle Colton",
+      "shortName": "Kyle",
+      "jersey": "08",
+      "jerseySource": "playbook_personnel",
+      "status": "fly_in",
+      "season": "2026-27",
+      "sourcePath": "team/players/kyle_colton.md"
+    },
+    {
+      "playerId": "lola_grace",
+      "name": "Lola Grace",
+      "shortName": "Lola",
+      "jersey": "30",
+      "jerseySource": "playbook_personnel",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/lola_grace.md"
+    },
+    {
+      "playerId": "max_brown",
+      "name": "Max Brown",
+      "shortName": "Max B",
+      "jersey": "51",
+      "jerseySource": "player_frontmatter",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/max_brown.md"
+    },
+    {
+      "playerId": "max_zonana",
+      "name": "Max Zonana",
+      "shortName": "Max Z",
+      "jersey": "05",
+      "jerseySource": "playbook_personnel",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/max_zonana.md"
+    },
+    {
+      "playerId": "tyler_czapkay",
+      "name": "Tyler Czapkay",
+      "shortName": "Tyler",
+      "jersey": "35",
+      "jerseySource": "player_frontmatter",
+      "status": "active",
+      "season": "2026-27",
+      "sourcePath": "team/players/tyler_czapkay.md"
+    }
+  ]
+}

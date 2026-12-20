@@ -17,6 +17,7 @@ Because storage is local to the browser, data is not shared between devices or u
 The current data model lives primarily in `src/App.tsx` and `src/stats.ts`.
 
 - `MatchState`: active match setup, roster, video sync, current rater workflow state, local knowledge base, and event log.
+- Generated defaults in `src/data/*.generated.json` are produced by `scripts/sync_from_ducks_agent.mjs` from `ducks-agent` playbook YAML and roster files.
 - `StatDefinition`: editable stat metadata shown in settings and used to convert events into stat entries.
 - `StatEvent`: normalized event log record. All event-form submissions ultimately create one or more `StatEvent` records.
 - `PossessionSegment`: interval data for home possession, away possession, contested possession, and out-of-play time.
@@ -59,6 +60,7 @@ Current tests focus on pure helper behavior:
 - match-time derivation
 - CSV escaping
 - stat defaults and exclusions
+- ducks-agent sync schema, unique play IDs, and idempotent regeneration
 
 Run:
 

@@ -1,0 +1,44 @@
+schema: duckplay-set-v1
+id: def_ko_v_formation
+name: "Defensive Kickoff: The V Formation"
+kind: play
+status: draft_for_bart
+situation:
+  phase: D-set
+  restart: kickoff
+  zone: DBX-M
+  side: C
+  formation: The V Formation
+personnel_2026_27:
+  with_kyle:
+    G: Max B (#51)
+    C: Bart (#07)
+    NW: Kyle (#08)
+    WW: Lola (#30)
+  without_kyle:
+    G: Max B (#51)
+    C: Bart (#07)
+    NW: Lola (#30)
+    WW: Tyler (#35)
+comms:
+  call_word: V Formation
+  caller: C
+  trigger_word: Rush!
+  reset_cue: Reset — Home!
+reads:
+- n: 1
+  code: R1
+  label: LW Wing Rush
+  kick_type: open_front_guard
+  spin_dir: straight
+  priority_color: read1_gold
+  mustard_pct: 85
+stats_bridge:
+  ps_stats_play_id: defense-kickoff-v-formation
+  ps_stats_type: defense
+  ps_stats_set_piece_code: KOr
+  v4_read_tags:
+  - Quick
+  - R1
+legal:
+  checked_by: fixture

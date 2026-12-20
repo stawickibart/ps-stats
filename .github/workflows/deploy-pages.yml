@@ -39,6 +39,9 @@ jobs:
       - name: Run tests
         run: npm test
 
+      - name: Confirm generated playbook defaults exist
+        run: test -f src/data/plays.generated.json && test -f src/data/players.generated.json
+
       - name: Build static app
         run: npm run build
 
