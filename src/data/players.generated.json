@@ -1,0 +1,113 @@
+{
+  "schema": "ps-stats-players-v1",
+  "source": "ducks-agent/team/players",
+  "homeTeam": "Ducks",
+  "count": 13,
+  "players": [
+    {
+      "id": "home-goalie",
+      "name": "Max B",
+      "team": "home",
+      "role": "1 - Goalie",
+      "active": true,
+      "playerId": "max_brown",
+      "jersey": "51"
+    },
+    {
+      "id": "home-center",
+      "name": "Bart",
+      "team": "home",
+      "role": "2 - Center",
+      "active": true,
+      "playerId": "bart_stawicki",
+      "jersey": "07"
+    },
+    {
+      "id": "home-near-wing",
+      "name": "Kyle",
+      "team": "home",
+      "role": "3 - Near Wing",
+      "active": true,
+      "playerId": "kyle_colton",
+      "jersey": "08"
+    },
+    {
+      "id": "home-far-wing",
+      "name": "Lola",
+      "team": "home",
+      "role": "4 - Far Wing",
+      "active": true,
+      "playerId": "lola_grace",
+      "jersey": "30"
+    },
+    {
+      "id": "home-sub-1",
+      "name": "Eddie",
+      "team": "home",
+      "role": "Substitute",
+      "active": false,
+      "playerId": "eddie_contreras",
+      "jersey": "25"
+    },
+    {
+      "id": "home-sub-2",
+      "name": "Max Z",
+      "team": "home",
+      "role": "Substitute",
+      "active": false,
+      "playerId": "max_zonana",
+      "jersey": "05"
+    },
+    {
+      "id": "home-sub-3",
+      "name": "Tyler",
+      "team": "home",
+      "role": "Substitute",
+      "active": false,
+      "playerId": "tyler_czapkay",
+      "jersey": "35"
+    },
+    {
+      "id": "away-goalie",
+      "name": "Away Goalie",
+      "team": "away",
+      "role": "1 - Goalie",
+      "active": true
+    },
+    {
+      "id": "away-center",
+      "name": "Away Center",
+      "team": "away",
+      "role": "2 - Center",
+      "active": true
+    },
+    {
+      "id": "away-near-wing",
+      "name": "Away Near Wing",
+      "team": "away",
+      "role": "3 - Near Wing",
+      "active": true
+    },
+    {
+      "id": "away-far-wing",
+      "name": "Away Far Wing",
+      "team": "away",
+      "role": "4 - Far Wing",
+      "active": true
+    },
+    {
+      "id": "away-sub-1",
+      "name": "Away Sub 1",
+      "team": "away",
+      "role": "Substitute",
+      "active": false
+    },
+    {
+      "id": "away-sub-2",
+      "name": "Away Sub 2",
+      "team": "away",
+      "role": "Substitute",
+      "active": false
+    }
+  ]
+}

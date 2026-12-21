@@ -280,10 +280,33 @@ function normalizeStats(stats?: StatDefinition[]) {
   return [...normalized, ...missingDefaults];
 }
 
+const STALE_DEFAULT_PLAY_IDS = new Set([
+  "offense-goal-kick-stack",
+  "offense-goal-kick-basic",
+  "offense-side-kick-own-half-basic",
+  "offense-side-kick-mid-tap-in",
+  "offense-mid-court-basic",
+  "offense-side-kick-near-box-basic",
+  "offense-side-kick-wall-basic",
+  "offense-top-box-indirect-middle-basic",
+  "offense-top-box-indirect-side-basic",
+  "offense-corner-basic",
+  "offense-corner-boom-boom",
+  "defense-goal-kick-50-50-or-shell",
+  "defense-side-kick-own-half-open",
+  "defense-side-kick-mid-funnel",
+  "defense-mid-court-arrow",
+]);
+
 function normalizePlays(plays?: PlayDefinition[]) {
   if (
     !plays?.length ||
-    plays.some((play) => play.id.startsWith("offensive-option") || play.id.startsWith("defensive-option"))
+    plays.some((play) => play.id.startsWith("offensive-option") || play.id.startsWith("defensive-option")) ||
+    plays.some(
+      (play) =>
+        STALE_DEFAULT_PLAY_IDS.has(play.id) ||
+        (play.sourceUrl ?? "").includes("docs.google.com/presentation"),
+    )
   ) {
     return DEFAULT_PLAYS;
   }
@@ -309,9 +332,11 @@ function normalizePlayers(players?: PlayerSlot[]) {
       player.id === "opp-dw" ||
       player.id === "opp-g",
   );
+  const staleDefaultNames = new Set(["Stan", "Ryan", "Lucas", "Jairo", "Matt"]);
   if (
     hasPreDucksDefaultIds ||
-    players.some((player) => player.name.startsWith("Home ") || player.name.startsWith("Away "))
+    players.some((player) => player.name.startsWith("Home ") || player.name.startsWith("Away ")) ||
+    players.some((player) => staleDefaultNames.has(player.name))
   ) {
     return DEFAULT_PLAYERS;
   }
@@ -5024,7 +5049,7 @@ function StatsSettingsPage({
             <p className="section-kicker">Play library</p>
             <h2 id="play-settings-title">Editable plays and art links</h2>
             <p className="muted">
-              Default play names are seeded from the linked Google Slides summaries. Update names
+              Default plays are generated from ducks-agent playbook/sets. Update names
               and art links here as the playbook evolves.
             </p>
           </div>

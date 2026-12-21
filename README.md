@@ -21,7 +21,7 @@ A browser-based rater console for collecting power soccer match statistics while
 - In-app notifications for invalid entries and competing information such as bad stat values, missing possession players, duplicate contested players, or incomplete game metadata.
 - Role-based entry screen with a rater workspace for video tagging and an admin workspace for setup, review, knowledge base, and tagged-game views.
 - Default player roles are Goalie (1), Center (2), Near Wing (3), and Far Wing (4) for each team.
-- Default teams are Ducks and Steamrollers.
+- Default teams are Ducks and a generic opponent. Home roster defaults are generated from `stawickibart/ducks-agent`.
 - Seeded fake tagged games populate admin review and knowledge-base views on first load.
 - Substitution tagging updates the active player list when the ball is out of play.
 
@@ -59,7 +59,7 @@ npm test
 
 1. Choose **Rater** on the entry screen.
 1. Initially, the rater can freely load/play/scrub the video while finding kickoff. The only setup fields shown are game location, teams, active players/substitutes, and which team has the ball when the first half starts.
-1. Default active players are Ducks: 1-Bart, 2-Stan, 3-Ryan, 4-Max and Steamrollers: 1-Lucas, 2-Jairo, 3-Matt, 4-Lola. These remain editable.
+1. Default active players are the generated 2026-27 Ducks starters (Goalie, Center, Near Wing, Far Wing) plus editable opponent slots. These remain editable.
 1. Click **Mark 1H start** at the kickoff moment. The selected team's Center (2) is automatically assumed to have possession.
 1. After the first half has started, the rest of the rater tools appear.
 1. While calibrating the video, play/pause freely until the first-half start is marked. After the first-half end is marked, play/pause freely again until the second-half start is marked.
@@ -114,7 +114,25 @@ Open **Stats & plays settings** in the app to:
 - add offensive or defensive plays
 - edit play names and links to play art
 
-The default offensive and defensive play names are seeded from the linked Google Slides summaries, with each default pointing back to the relevant slide as its play-art/source link.
+The default offensive and defensive plays are generated from `stawickibart/ducks-agent` `playbook/sets/` (`duckplay-set-v1`). Each default points back to the source YAML.
+
+## Sync playbook and roster from ducks-agent
+
+`ducks-agent` is the single source of truth. Regenerate `ps-stats` JSON with:
+
+```bash
+npm run sync:ducks-agent
+```
+
+The script reads `playbook/sets/` (finalized sets plus `scouting/`) and `team/players/` roster files, validates them, and rewrites:
+
+- `src/data/plays.generated.json`
+- `src/data/players.generated.json`
+- `src/data/roster.generated.json`
+- `src/data/playbook.generated.json`
+- `src/data/sync-meta.generated.json`
+
+Optional flags: `--source <ducks-agent-root>`, `--check`, `--no-clone`. Set `DUCKS_AGENT_PATH` to skip cloning.
 
 ## Adapted stat ideas
 

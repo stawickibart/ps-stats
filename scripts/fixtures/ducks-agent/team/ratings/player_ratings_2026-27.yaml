@@ -1,0 +1,6 @@
+players:
+  bart_stawicki: {pos_1_goalie: 4, pos_2_center: 4, pos_3_near_wing: 4, pos_4_far_wing: 5}
+  max_brown: {pos_1_goalie: 3, pos_2_center: 2, pos_3_near_wing: 3, pos_4_far_wing: 3}
+  lola_grace: {pos_1_goalie: 2, pos_2_center: 2, pos_3_near_wing: 3, pos_4_far_wing: 4}
+  kyle_colton: {pos_1_goalie: 3, pos_2_center: 3, pos_3_near_wing: 4, pos_4_far_wing: 4}
+  tyler_czapkay: {pos_1_goalie: 0, pos_2_center: 0, pos_3_near_wing: 2, pos_4_far_wing: 3}

@@ -1,0 +1,31 @@
+schema: duckplay-set-v1
+id: scout_gophers_gk_central_22m59s
+name: 'Scout: Chico Gophers Central Goal Kick (C02 Goal #2)'
+kind: scouting
+team: Chico Gophers
+perspective: opponent
+status: decoded
+situation:
+  phase: O-set
+  restart: goal kick
+  zone: DBX-M
+  side: C
+  formation: Central Goal Kick -> Bart Trap
+scouting_roster:
+  opponent_team: Chico Gophers
+  opponent_cast:
+    K: Gophers GK
+    C: Hunter
+    NW: Josh Burger
+    WW: Gophers Wing
+reads:
+- n: 1
+  code: R1
+  label: Observed Kick
+  kick_type: open_front_guard
+  spin_dir: straight
+  priority_color: read1_gold
+  mustard_pct: 80
+legal:
+  checked_by: fixture
+  passed: true
