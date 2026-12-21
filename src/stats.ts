@@ -594,6 +594,36 @@ export const STAT_DEFINITIONS: StatDefinition[] = [
     tone: "discipline",
     active: true,
   },
+  {
+    id: "pco-capitalized",
+    code: "PCO+",
+    label: "PCO Capitalized",
+    detail:
+      "Possession-Control Opportunity capitalized in an uncontrolled/contested 1v1 by either settling into a controlled 1v1/carry (< 2.5 m/s or trapped within 0.9 m for >= 0.5 s) or intentionally redirecting a deflection cleanly to a teammate.",
+    valueType: "integer",
+    tone: "possession",
+    active: true,
+  },
+  {
+    id: "set-piece-won-dangerous",
+    code: "SPW+",
+    label: "Set Piece Won (Dangerous Zone)",
+    detail:
+      "Intentional set-piece creation in an attacking zone (e.g. banking/90-ing the ball off a defender near the attacking corner or box to win a kick-in/corner, or winning a penalty). Tracked as positive creation rather than a turnover or misplaced pass.",
+    valueType: "integer",
+    tone: "attack",
+    active: true,
+  },
+  {
+    id: "quick-restart",
+    code: "QR",
+    label: "Quick Restart (<= 3.0s)",
+    detail:
+      "Ball-spotted restart kicked within <= 3.0 s of stationary referee placement (SET_SETUP_TEMPO) before the opponent defense sets.",
+    valueType: "integer",
+    tone: "possession",
+    active: true,
+  },
 ];
 
 export const STAT_VALUE_TYPES: StatValueType[] = ["integer", "decimal", "string", "boolean", "time"];
