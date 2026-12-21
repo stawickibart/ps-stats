@@ -1,7 +1,7 @@
 {
   "schema": "ps-stats-ducks-agent-sync-meta-v1",
   "source_repo": "stawickibart/ducks-agent",
-  "source_commit": "26e2065305de74acd0fd228c36ddd3b853e6fb48",
+  "source_commit": "37ba24fd88f83cbdcd6dbb0d31327f87b658f452",
   "finalized_set_count": 26,
   "scouting_set_count": 2,
   "roster_count": 7,

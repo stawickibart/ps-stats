@@ -36,6 +36,48 @@ describe("stat definitions", () => {
     const codes = STAT_DEFINITIONS.map((definition) => definition.code);
     expect(new Set(codes).size).toBe(codes.length);
   });
+
+  it("includes power-soccer PCO+, SPW+, and Quick Restart stats", () => {
+    expect(STAT_DEFINITIONS).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          id: "pco-capitalized",
+          code: "PCO+",
+          label: "PCO Capitalized",
+          valueType: "integer",
+          tone: "possession",
+          active: true,
+        }),
+        expect.objectContaining({
+          id: "set-piece-won-dangerous",
+          code: "SPW+",
+          label: "Set Piece Won (Dangerous Zone)",
+          valueType: "integer",
+          tone: "attack",
+          active: true,
+        }),
+        expect.objectContaining({
+          id: "quick-restart",
+          code: "QR",
+          label: "Quick Restart (<= 3.0s)",
+          valueType: "integer",
+          tone: "possession",
+          active: true,
+        }),
+      ]),
+    );
+  });
+
+  it("documents PCO+, SPW+, and QR with power-soccer rating criteria", () => {
+    const byCode = Object.fromEntries(STAT_DEFINITIONS.map((definition) => [definition.code, definition]));
+
+    expect(byCode["PCO+"]?.detail).toMatch(/Possession-Control Opportunity/i);
+    expect(byCode["PCO+"]?.detail).toMatch(/uncontrolled\/contested 1v1/i);
+    expect(byCode["SPW+"]?.detail).toMatch(/attacking zone/i);
+    expect(byCode["SPW+"]?.detail).toMatch(/turnover or misplaced pass/i);
+    expect(byCode.QR?.detail).toMatch(/<= 3\.0 s/);
+    expect(byCode.QR?.detail).toMatch(/SET_SETUP_TEMPO/);
+  });
 });
 
 describe("CSV helpers", () => {

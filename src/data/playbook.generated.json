@@ -2,7 +2,7 @@
   "schema": "v4-sp-playbook-manifest-v1",
   "playbook_schema": "duckplay-set-v1",
   "source_repo": "stawickibart/ducks-agent",
-  "source_commit": "26e2065305de74acd0fd228c36ddd3b853e6fb48",
+  "source_commit": "37ba24fd88f83cbdcd6dbb0d31327f87b658f452",
   "count": 26,
   "scouting_count": 2,
   "ps_stats_default_plays": [
