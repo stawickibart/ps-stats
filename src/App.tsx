@@ -20,6 +20,11 @@ import {
   createEventId,
   downloadCsv,
 } from "./stats";
+import {
+  buildClipAuditExportPayload,
+  downloadJson,
+  type ClipAuditRecord,
+} from "./clipConfidence";
 import { YouTubeVideoPlayer } from "./YouTubeVideoPlayer";
 import {
   DEFAULT_VIDEO_SYNC,
@@ -51,6 +56,7 @@ type MatchState = {
   knowledgeBase: KnowledgeBase;
   players: PlayerSlot[];
   events: StatEvent[];
+  clipAudits: ClipAuditRecord[];
 };
 
 const STORAGE_KEY = "power-soccer-stat-rater-v1";
@@ -257,6 +263,7 @@ const initialState: MatchState = {
   knowledgeBase: createSeedKnowledgeBase(),
   players: DEFAULT_PLAYERS,
   events: [],
+  clipAudits: [],
 };
 
 function normalizeStats(stats?: StatDefinition[]) {
@@ -1174,6 +1181,7 @@ function readStoredState(): MatchState {
       knowledgeBase: normalizeKnowledgeBase(parsed.knowledgeBase),
       players,
       events: parsed.events ?? [],
+      clipAudits: parsed.clipAudits ?? [],
     };
   } catch {
     return initialState;
@@ -2287,6 +2295,10 @@ function App() {
     previousPossessionVideoSeconds.current = 0;
   };
 
+  const exportClipAuditJson = () => {
+    downloadJson("power-soccer-clip-audit.json", buildClipAuditExportPayload(match.clipAudits));
+  };
+
   const exportEvents = () => {
     downloadCsv("power-soccer-events.csv", [
       [
@@ -2539,6 +2551,7 @@ function App() {
           onFinishGame={finishGame}
           onExportSummary={exportSummary}
           onExportEvents={exportEvents}
+          onExportClipAuditJson={exportClipAuditJson}
           onDeleteEvent={deleteEvent}
           onResetMatch={resetMatch}
         />
@@ -2983,6 +2996,9 @@ function App() {
               </button>
               <button type="button" onClick={exportEvents}>
                 Export event CSV
+              </button>
+              <button type="button" onClick={exportClipAuditJson}>
+                Export clip/audit JSON
               </button>
             </div>
           </div>
@@ -4254,6 +4270,7 @@ type AdminOverviewPageProps = {
   onFinishGame: () => void;
   onExportSummary: () => void;
   onExportEvents: () => void;
+  onExportClipAuditJson: () => void;
   onDeleteEvent: (eventId: string) => void;
   onResetMatch: () => void;
 };
@@ -4268,6 +4285,7 @@ function AdminOverviewPage({
   onFinishGame,
   onExportSummary,
   onExportEvents,
+  onExportClipAuditJson,
   onDeleteEvent,
   onResetMatch,
 }: AdminOverviewPageProps) {
@@ -4289,6 +4307,9 @@ function AdminOverviewPage({
               </button>
               <button type="button" onClick={onExportEvents}>
                 Export event CSV
+              </button>
+              <button type="button" onClick={onExportClipAuditJson}>
+                Export clip/audit JSON
               </button>
             </div>
           </div>
