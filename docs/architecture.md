@@ -20,6 +20,7 @@ The current data model lives primarily in `src/App.tsx` and `src/stats.ts`.
 - Generated defaults in `src/data/*.generated.json` are produced by `scripts/sync_from_ducks_agent.mjs` from `ducks-agent` playbook YAML and roster files.
 - `StatDefinition`: editable stat metadata shown in settings and used to convert events into stat entries.
 - `StatEvent`: normalized event log record. All event-form submissions ultimately create one or more `StatEvent` records.
+- Clip/audit JSON payloads run through `evaluateKinematicPlausibility` / `applyKinematicConfidenceGate` before export. Chair speed is checked against the Power Soccer **10 km/h (2.78 m/s)** cap, including opponent tracks. Failing clips cannot stay High Confidence and are capped at `<= 0.74`.
 - `PossessionSegment`: interval data for home possession, away possession, contested possession, and out-of-play time.
 - `GameSnapshot`: frozen finished-game record stored in the local knowledge base.
 - `TeamKnowledge` / `PlayerKnowledge`: local rollups generated from finished games.
@@ -61,6 +62,7 @@ Current tests focus on pure helper behavior:
 - CSV escaping
 - stat defaults and exclusions
 - ducks-agent sync schema, unique play IDs, and idempotent regeneration
+- kinematic plausibility gate: speed, teleport, 10 km/h sustained cap, acceleration/oscillation, chair overlap, empty floor, opponent tracks, and High-Confidence downgrade
 
 Run:
 
